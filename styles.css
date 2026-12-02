@@ -238,17 +238,21 @@ button {
   left: clamp(14rem, 33vw, 46rem);
   top: clamp(0.9rem, 3.2vh, 2.6rem);
   right: -8vw;
-  bottom: -10vh;
+  /* bottom: -10vh; */
   min-width: 0;
   display: flex;
   flex-direction: column;
+  padding: 2rem;
+  /* padding-bottom: 2rem; */
   /* Right/bottom padding absorbs the off-screen bleed so content stays framed. */
-  padding:
+  /* padding:
     clamp(1.4rem, 2.6vw, 2.8rem)
     calc(8vw + clamp(1.4rem, 3.4vw, 3.6rem))
     calc(10vh + clamp(0.8rem, 2vh, 1.6rem))
-    clamp(1.4rem, 2.6vw, 2.8rem);
-  border-radius: clamp(2rem, 3.4vw, 3.4rem) 0 0 0;
+    clamp(1.4rem, 2.6vw, 2.8rem); */
+    border-radius: 2rem;
+  /* border-radius: clamp(2rem, 3.4vw, 3.4rem) 0 0 0; */
+  /* border-radius: clamp(2rem, 3.4vw, 3.4rem) 0 0 0; */
   background:
     linear-gradient(155deg,
       rgba(24, 96, 244, 0.42),
